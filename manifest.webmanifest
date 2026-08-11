@@ -1,7 +1,7 @@
-{   "id": "./",
-    
-    "name": "Cardápio ",
-    "short_name": "Cardápio digital responsivo do sabor da Vila",
+{   
+    "id": "./",    
+    "name": "Cardápio digital responsivo do sabor da Vila",
+    "short_name": "Cardápio",
     "start_url":"./cardapio.html",
     "display": "standalone",
 
@@ -18,6 +18,4 @@
             "type": "image/png"
         }
     ]
-
-
 }
